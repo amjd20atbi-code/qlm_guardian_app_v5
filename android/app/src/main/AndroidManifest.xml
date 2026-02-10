@@ -1,7 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="قلم التوثيق"
+        android:label="qlm_guardian_app_v5"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
